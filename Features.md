@@ -1,23 +1,37 @@
-## Examples
+## Image Search
 
+By default, `finder` uses the unsafe setting and brings your query to `firefox -private-window`.
+
+To avert this, pass `--safe`, which uses `xdg-open` instead.
+
+* `di Atacama Desert --big` searches for _big images_ of 'Atacama Desert' using DuckDuckGo
+* `gi test` searches for 'test' on images.google.com
+* `bi test` searches for 'test' on images.bing.com
+
+## Integrations
+
+* "slang that's what she said" brings up 'that's what she said' on urbandictionary.com
+* "lucky test" or "first test" brings up the first possible page for the keyword 'test'
 * "g test" searches for 'test' on google.com
-* "gi test" searches for 'test' on images.google.com
-* "bi test" searches for 'test' on images.bing.com
-* "gi test --unsafe" searches 'test' on images.google.com without restrictions
-* "g test --this" searches for 'test' on google.com in the current website
-* "gi test --this --unsafe" searches for 'test' on images.google.com in the current website without restrictions
 * "gn sarah palin" searches for 'sarah palin' on news.google.com
 * "gm 669 Lexington Ave, Clifton, New Jersey" searches that address on maps.google.com
 
-## Specific Content Search
+## Online Repository querying
+
+* "wiki Unix" brings up the page for Unix on Wikipedia.org
+* `imdb The Matrix` brings up 'The Matrix' on imdb
+
+## Finding media
 
 * "ebook Bhagavad Gita" searches google.com intelligently for Gita ebooks
 * "music Liszt" searches google.com intelligently for Liszt songs
-*  "slang that's what she said" brings up 'that's what she said' on urbandictionary.com
-*  "wiki Unix" brings up the page for Unix on Wikipedia.org
-*  "imdb The Matrix" brings up 'The Matrix' on imdb
-*  "lucky test" or "first test" brings up the first possible page for the keyword 'test'
-*  "torrents Ubuntu" or "torrent Ubuntu" searches for Ubuntu torrents
+* "torrents Ubuntu" or "torrent Ubuntu" searches for Ubuntu torrents
+
+## Browser-only features
+
+* "g test --this" searches for 'test' on google.com in the current website
+* "gi test --this --unsafe" searches for 'test' on images.google.com in the current website without restrictions
+
 
 ## Alternatives
 
