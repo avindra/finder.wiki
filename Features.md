@@ -23,8 +23,8 @@ To avert this, pass `--safe`, which uses `xdg-open` instead.
 
 ## Finding media
 
-* "ebook Bhagavad Gita" searches google.com intelligently for Gita ebooks
-* "music Liszt" searches google.com intelligently for Liszt songs
+* "ebook Bhagavad Gita" searches google.com for Gita ebooks
+* "music Liszt" searches google.com for Liszt songs
 * "torrents Ubuntu" or "torrent Ubuntu" searches for Ubuntu torrents
 
 ## Browser-only features
